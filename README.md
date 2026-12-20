@@ -1,4 +1,6 @@
 # Laboratório prático DIO
+Projeto prático de cibersegurança em laboratório isolado para simular ataques de força bruta e password spraying com Kali Linux e Medusa contra alvos vulneráveis (como Metasploitable 2 e DVWA), registrando evidências e medidas de defesa.
+
 Todos os testes descritos foram executados exclusivamente em laboratório local isolado (`Host-Only`) e controlado, com fins educacionais. Não reproduza estas técnicas em sistemas ou redes sem autorização expressa.
 
 # Configuração do Ambiente
