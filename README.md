@@ -1,7 +1,7 @@
 # Configuração do Ambiente
 1. > Instalar e configurar duas máquinas virtuais, uma com Kali Linux para poder realizar os testes e a outra com Metaxploit 2 para servir de laboratório, sendo as duas máquinas em rede Host-Only para evitar exposição a redes externas. Por segurança, salvar uma snapshots das máquinas antes da execução para restaurar o laboratório limpo. Salvar um snapshot das duas máquinas para ter um ponto de reversão. Ao fim checar a conexão realizando um ping para o ip do Metasploitable.
 
-    ´´ping -c 3 192.168.56.101´´
+    ´´´ping -c 3 192.168.56.101´´´
 
 2. > Mapear as portas que estão abertas no Metaxploit:
 
