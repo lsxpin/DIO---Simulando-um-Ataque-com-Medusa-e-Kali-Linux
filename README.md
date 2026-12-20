@@ -94,8 +94,9 @@
     user:[postfix] rid:[0x4bc]
     ```
 
-
-    medusa -h 192.168.56.101 -U usersSMB.txt -P passSMB.txt -M smbnt -t smbnt -t 2 -T 50 
+    ```bash
+    medusa -h 192.168.56.101 -U usersSMB.txt -P passSMB.txt -M smbnt -t smbnt -t 2 -T 50
+    ```
 
 3. Resultado de destaque:
 
